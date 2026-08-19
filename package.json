@@ -4,10 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview"
-  },
+  "dev": "vite",
+  "build": "tsc && vite build",
+  "build:staging": "tsc -b && vite build --mode staging",
+  "build:live": "tsc -b && vite build --mode production",
+  "preview": "vite preview"
+},
   "devDependencies": {
     "typescript": "~6.0.2",
     "vite": "^8.2.0"
