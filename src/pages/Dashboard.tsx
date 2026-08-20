@@ -1,19 +1,18 @@
 import React from 'react';
+import { Box } from '@mui/material';
 import { DashboardLayout } from '../components/dashboard/DashboardLayout';
 import { CurrentWeatherSidebar } from '../components/dashboard/CurrentWeatherSidebar';
-import { Box, Typography } from '@mui/material';
+import { ForecastRow } from '../components/dashboard/ForecastRow';
+import { HighlightsGrid } from '../components/dashboard/HighlightsGrid'; // <-- Add this import
 
 const Dashboard: React.FC = () => {
   return (
     <DashboardLayout>
       <CurrentWeatherSidebar />
-      <Box>
-        <Typography variant="h4" gutterBottom>
-          Today's Overview
-        </Typography>
-        <Typography variant="body1" color="text.secondary">
-          Forecast and Highlight tiles will go here...
-        </Typography>
+      
+      <Box sx={{ display: 'flex', flexDirection: 'column' }}>
+        <ForecastRow />
+        <HighlightsGrid /> {/* <-- Add the component here */}
       </Box>
     </DashboardLayout>
   );
