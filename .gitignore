@@ -7,6 +7,10 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Firebase
+.firebase/
+.firebaserc
+
 # Dependencies
 node_modules
 
