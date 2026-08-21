@@ -49,7 +49,7 @@ export const CurrentWeatherSidebar: React.FC = () => {
   const dayName = new Date().toLocaleDateString('en-US', { weekday: 'long' });
 
   return (
-    <Card sx={{ p: 3, height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', backgroundColor: '#1C1C1E', boxShadow: 'none', borderRadius: 2 }}>
+    <Card sx={{ p: { xs: 2, md: 3 }, height: { xs: 'auto', md: '100%' }, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', backgroundColor: '#1C1C1E', boxShadow: 'none', borderRadius: 2 }}>
       
       <Box sx={{ display: 'flex', flexDirection: 'column' }}>
         {/* Search Bar */}
@@ -76,12 +76,12 @@ export const CurrentWeatherSidebar: React.FC = () => {
       />
       
       {/* Main 3D Icon */}
-      <Box sx={{ my: 2, display: 'flex', justifyContent: 'center' }}>
-        <img src={iconUrl} alt="Weather Icon" width={150} height={150} style={{ filter: 'drop-shadow(0px 10px 10px rgba(0,0,0,0.3))' }} />
+      <Box sx={{ my: { xs: 1, md: 2 }, display: 'flex', justifyContent: 'center' }}>
+        <img src={iconUrl} alt="Weather Icon" width={120} height={120} style={{ filter: 'drop-shadow(0px 10px 10px rgba(0,0,0,0.3))' }} />
       </Box>
 
       {/* Temperature */}
-      <Typography variant="h1" sx={{ fontSize: '4rem', fontWeight: 600, textAlign: 'center' }}>
+      <Typography variant="h1" sx={{ fontSize: { xs: '3rem', md: '4rem' }, fontWeight: 600, textAlign: 'center' }}>
         {currentTemp}°C
       </Typography>
 

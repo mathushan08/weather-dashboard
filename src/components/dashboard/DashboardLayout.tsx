@@ -7,11 +7,13 @@ export const DashboardLayout: React.FC<{ children: React.ReactNode }> = ({ child
       sx={{
         display: 'grid',
         gridTemplateColumns: { xs: '1fr', md: '300px 1fr', lg: '320px 1fr' },
-        gap: { xs: 2, md: 3 }, 
-        height: '100vh',       
-        overflow: 'hidden',    
+        gap: { xs: 2, md: 3 },
+        // Desktop: fixed viewport height with no scroll
+        // Mobile: natural height, allow vertical scroll
+        height: { xs: 'auto', md: '100vh' },
+        overflow: { xs: 'auto', md: 'hidden' },
         bgcolor: 'background.default',
-        p: { xs: 2, md: 3 }    
+        p: { xs: 1.5, md: 3 },
       }}
     >
       {children}

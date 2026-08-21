@@ -100,13 +100,13 @@ export const HighlightsGrid: React.FC = () => {
   });
 
   return (
-    <Box sx={{ mt: 1, flexGrow: 1, display: 'flex', flexDirection: 'column', minHeight: 0 }}>  
+    <Box sx={{ mt: 1, flexGrow: { xs: 0, md: 1 }, display: 'flex', flexDirection: 'column', minHeight: 0 }}>
       <Typography variant="h6" sx={{ mb: 1, fontWeight: 600 }}>{t('dashboard.overview')}</Typography>
       
       <Box 
         sx={{ 
           display: 'grid', 
-          gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: 'repeat(3, minmax(0, 1fr))' },
+          gridTemplateColumns: { xs: '1fr 1fr', md: 'repeat(3, minmax(0, 1fr))' },
           gap: 1.5 
         }}
       >
@@ -132,8 +132,8 @@ export const HighlightsGrid: React.FC = () => {
           gridTemplateColumns: { xs: '1fr', md: '2fr 1fr' },
           gap: 1.5,
           mt: 1.5,
-          flexGrow: 1,
-          minHeight: 0
+          flexGrow: { xs: 0, md: 1 },
+          minHeight: { xs: 'auto', md: 0 }
         }}
       >
         {/* Precipitation Card */}

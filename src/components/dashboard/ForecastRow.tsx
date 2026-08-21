@@ -21,11 +21,15 @@ export const ForecastRow: React.FC = () => {
         <Typography variant="h6" sx={{ borderBottom: '2px solid white', cursor: 'pointer', pb: 0.5 }}>{t('dashboard.week')}</Typography>
       </Box>
 
-      {/* 7-column equal-width grid for forecast cards */}
+      {/* Scrollable on mobile, 7-col grid on desktop */}
       <Box sx={{ 
-        display: 'grid', 
-        gridTemplateColumns: 'repeat(7, minmax(0, 1fr))',
-        gap: 1.5
+        display: { xs: 'flex', md: 'grid' },
+        gridTemplateColumns: { md: 'repeat(7, minmax(0, 1fr))' },
+        gap: 1.5,
+        overflowX: { xs: 'auto', md: 'unset' },
+        pb: { xs: 1, md: 0 },
+        '&::-webkit-scrollbar': { height: 4 },
+        '&::-webkit-scrollbar-thumb': { backgroundColor: 'rgba(255,255,255,0.15)', borderRadius: 2 },
       }}>
         {daily.time.slice(0, 7).map((dateString, index) => {
           const date = new Date(dateString);
@@ -37,7 +41,9 @@ export const ForecastRow: React.FC = () => {
             <Card 
               key={dateString} 
               sx={{ 
-                p: 1.5, 
+                p: 1.5,
+                minWidth: { xs: 80, md: 'unset' },
+                flexShrink: { xs: 0, md: 'unset' },
                 display: 'flex', 
                 flexDirection: 'column', 
                 alignItems: 'center',

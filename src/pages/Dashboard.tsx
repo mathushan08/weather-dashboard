@@ -11,7 +11,7 @@ const Dashboard: React.FC = () => {
     <DashboardLayout>
       <CurrentWeatherSidebar />
       
-      <Card sx={{ display: 'flex', flexDirection: 'column', p: { xs: 2, md: 3 }, borderRadius: 2, height: '100%', backgroundColor: '#1C1C1E', boxShadow: 'none', overflow: 'hidden', minHeight: 0 }}>
+      <Card sx={{ display: 'flex', flexDirection: 'column', p: { xs: 2, md: 3 }, borderRadius: 2, height: { xs: 'auto', md: '100%' }, backgroundColor: '#1C1C1E', boxShadow: 'none', overflow: 'hidden', minHeight: 0 }}>
         <LanguageSwitcher />
         <Box sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', minHeight: 0 }}>
           <ForecastRow />
