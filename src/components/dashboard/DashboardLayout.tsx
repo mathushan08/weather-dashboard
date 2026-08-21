@@ -7,7 +7,7 @@ export const DashboardLayout: React.FC<{ children: React.ReactNode }> = ({ child
       sx={{
         display: 'grid',
         gridTemplateColumns: { xs: '1fr', md: '300px 1fr', lg: '320px 1fr' },
-        gap: { xs: 2, md: 2 }, 
+        gap: { xs: 2, md: 3 }, 
         height: '100vh',       
         overflow: 'hidden',    
         bgcolor: 'background.default',

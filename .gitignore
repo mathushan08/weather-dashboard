@@ -7,9 +7,25 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Firebase
+.firebase/
+.firebaserc
+
+# Dependencies
 node_modules
+
+# Build output
 dist
 dist-ssr
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.development
+.env.staging
+.env.production
+
+# Local config
 *.local
 
 # Editor directories and files
