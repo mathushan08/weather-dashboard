@@ -120,10 +120,12 @@ export const HighlightsGrid: React.FC = () => {
           <Typography variant="body2" sx={{ color: uvColor, mt: 1, fontWeight: 500 }}>{uvStatus}</Typography>
         </HighlightCard>
 
-        <HighlightCard title={t('highlights.pressure')} icon={pressureIcon}>
-          <Typography variant="h3" sx={{ fontWeight: 600 }}>{pressure}</Typography>
-          <Typography variant="body2" sx={{ mt: 1, fontWeight: 500 }}>{pressureStatus}</Typography>
-        </HighlightCard>
+        <Box sx={{ gridColumn: { xs: 'span 2', md: 'span 1' } }}>
+          <HighlightCard title={t('highlights.pressure')} icon={pressureIcon}>
+            <Typography variant="h3" sx={{ fontWeight: 600 }}>{pressure}</Typography>
+            <Typography variant="body2" sx={{ mt: 1, fontWeight: 500 }}>{pressureStatus}</Typography>
+          </HighlightCard>
+        </Box>
       </Box>
 
       <Box 
@@ -144,12 +146,12 @@ export const HighlightsGrid: React.FC = () => {
           backgroundColor: '#2A2A2D',
           boxShadow: 'none',
           borderRadius: 2,
-          minHeight: 0
+          minHeight: { xs: 200, md: 0 }
         }}>
           <Typography variant="body2" color="text.secondary" gutterBottom>
             {t('highlights.precipitation')}
           </Typography>
-          <Box sx={{ flexGrow: 1, minHeight: 0 }}>
+          <Box sx={{ flexGrow: 1, height: { xs: 160, md: '100%' }, minHeight: { xs: 160, md: 0 } }}>
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={precipitationData} margin={{ top: 10, right: 10, left: -25, bottom: 0 }}>
                 <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(255,255,255,0.1)" />
